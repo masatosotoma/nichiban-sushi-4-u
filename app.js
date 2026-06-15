@@ -47,10 +47,9 @@ const translations = {
     "info-subtitle": "Find Us",
     "info-title": "Hours & Location",
     "info-hours-title": "Opening Hours",
-    "day-weekday": "Tue - Thu",
-    "day-weekend": "Fri - Sat",
-    "day-sunday": "Sunday",
-    "day-monday": "Monday",
+    "day-wed-thu-sun": "Wed, Thu & Sun",
+    "day-fri-sat": "Fri & Sat",
+    "day-mon-tue": "Mon & Tue",
     "status-closed": "Closed",
     "info-loc-title": "Our Location",
     "info-loc-desc": "Conveniently located in the heart of Mount Pleasant with street parking available.",
@@ -120,10 +119,9 @@ const translations = {
     "info-subtitle": "寻找我们",
     "info-title": "营业时间与地址",
     "info-hours-title": "营业时间",
-    "day-weekday": "周二至周四",
-    "day-weekend": "周五至周六",
-    "day-sunday": "星期日",
-    "day-monday": "星期一",
+    "day-wed-thu-sun": "周三、周四及周日",
+    "day-fri-sat": "周五至周六",
+    "day-mon-tue": "周一至周二",
     "status-closed": "休息",
     "info-loc-title": "店铺地址",
     "info-loc-desc": "交通便利，位于温哥华 Mount Pleasant 中心，提供街边停车位。",
@@ -193,10 +191,9 @@ const translations = {
     "info-subtitle": "Nous Trouver",
     "info-title": "Horaires & Accès",
     "info-hours-title": "Horaires d'Ouverture",
-    "day-weekday": "Mar - Jeu",
-    "day-weekend": "Ven - Sam",
-    "day-sunday": "Dimanche",
-    "day-monday": "Lundi",
+    "day-wed-thu-sun": "Mer, Jeu & Dim",
+    "day-fri-sat": "Ven & Sam",
+    "day-mon-tue": "Lun & Mar",
     "status-closed": "Fermé",
     "info-loc-title": "Notre Adresse",
     "info-loc-desc": "Idéalement situé au cœur de Mount Pleasant avec stationnement payant disponible dans la rue.",
@@ -529,17 +526,14 @@ function setLanguage(lang) {
 
   // Re-translate complex structured nodes manually
   document.querySelectorAll(".info-card").forEach(card => {
-    const weekdayCell = card.querySelector("[data-i18n='day-weekday']");
-    if (weekdayCell) weekdayCell.textContent = translations[lang]["day-weekday"];
+    const wedThuSunCell = card.querySelector("[data-i18n='day-wed-thu-sun']");
+    if (wedThuSunCell) wedThuSunCell.textContent = translations[lang]["day-wed-thu-sun"];
     
-    const weekendCell = card.querySelector("[data-i18n='day-weekend']");
-    if (weekendCell) weekendCell.textContent = translations[lang]["day-weekend"];
+    const friSatCell = card.querySelector("[data-i18n='day-fri-sat']");
+    if (friSatCell) friSatCell.textContent = translations[lang]["day-fri-sat"];
     
-    const sundayCell = card.querySelector("[data-i18n='day-sunday']");
-    if (sundayCell) sundayCell.textContent = translations[lang]["day-sunday"];
-    
-    const mondayCell = card.querySelector("[data-i18n='day-monday']");
-    if (mondayCell) mondayCell.textContent = translations[lang]["day-monday"];
+    const monTueCell = card.querySelector("[data-i18n='day-mon-tue']");
+    if (monTueCell) monTueCell.textContent = translations[lang]["day-mon-tue"];
     
     const closedCell = card.querySelector("[data-i18n='status-closed']");
     if (closedCell) closedCell.textContent = translations[lang]["status-closed"];
