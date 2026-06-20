@@ -4,7 +4,6 @@ const translations = {
     "brand-sub": "SUSHI & BAR",
     "nav-home": "Home",
     "nav-menu": "Menu",
-    "nav-story": "Our Story",
     "nav-info": "Hours & Location",
     "hero-badge": "Tokyo Culinary Tradition",
     "hero-title-1": "Artisanal Sushi",
@@ -16,18 +15,8 @@ const translations = {
     "menu-subtitle": "Explore Flavours",
     "menu-title": "Our Menu",
     
-    // Toggle Buttons & Search
-    "toggle-digital": "Digital Menu",
-    "toggle-sheets": "Original Sheets",
+    // Search Box Placeholder
     "search-placeholder": "Search menu items (e.g. Salmon, Roll, Sake)...",
-    "printed-menu-text": "Prefer to view our printed paper menu sheets?",
-    "view-sheets-btn": "View Original Menu Sheets",
-    
-    // Sheets Category Tabs
-    "tab-all": "All",
-    "tab-main": "Main Course",
-    "tab-specials": "Chef's Specials",
-    "tab-drinks": "Drinks & Desserts",
     
     // Digital Category Tabs
     "tab-digital-all": "All Dishes",
@@ -39,11 +28,6 @@ const translations = {
     "tab-digital-drinks": "Drinks",
 
     // General Static Content
-    "story-subtitle": "The Craft",
-    "story-title": "Crafting Perfection Since 2012",
-    "story-p1": "At Nichiban Sushi, we believe sushi is more than just food; it is a meticulous art form. Our head chef brings over two decades of traditional culinary experience from Ginza, Tokyo, combining it with locally-sourced, seasonal ingredients to create a menu that bridges tradition and modernity.",
-    "story-p2": "Every grain of rice is seasoned to body temperature, and every slice of fish is hand-selected at dawn. We take pride in delivering an authentic experience that honors the simplicity and richness of Japanese gastronomy.",
-    "story-quote": '"To make sushi is to listen to the ocean, respect the rice, and satisfy the soul."',
     "info-subtitle": "Find Us",
     "info-title": "Hours & Location",
     "info-hours-title": "Opening Hours",
@@ -60,23 +44,12 @@ const translations = {
     "footer-quick-links": "Quick Links",
     "footer-social-title": "Follow Us",
     "footer-copyright-note": "© 2026 Nichiban Sushi. All rights reserved.",
-    "footer-legal": "Designed with passion. Freshness certified.",
-    
-    // Lightbox caption prefix
-    "lightbox-page": "Menu Page",
-    "menu-title-1": "Main Dinner Menu",
-    "menu-title-2": "Nigiri & Hosomaki",
-    "menu-title-3": "Uramaki & Temaki",
-    "menu-title-4": "Seasonal Omakase",
-    "menu-title-5": "Lunch Specials",
-    "menu-title-6": "Chef's Tasting Platters",
-    "menu-title-7": "Premium Drink List"
+    "footer-legal": "Designed with passion. Freshness certified."
   },
   zh: {
     "brand-sub": "居酒屋与寿司",
     "nav-home": "首页",
     "nav-menu": "菜单",
-    "nav-story": "品牌故事",
     "nav-info": "营业时间与地址",
     "hero-badge": "源自东京的传统技艺",
     "hero-title-1": "匠人手作寿司",
@@ -88,18 +61,8 @@ const translations = {
     "menu-subtitle": "探索美味",
     "menu-title": "特色菜单",
     
-    // Toggle Buttons & Search
-    "toggle-digital": "电子菜单",
-    "toggle-sheets": "印刷原档",
+    // Search Box Placeholder
     "search-placeholder": "搜索餐点（如三文鱼、卷物、清酒）...",
-    "printed-menu-text": "想要浏览原装打印版纸质菜单吗？",
-    "view-sheets-btn": "查看原档菜单图片",
-    
-    // Sheets Category Tabs
-    "tab-all": "全部",
-    "tab-main": "经典主食",
-    "tab-specials": "主厨特选",
-    "tab-drinks": "酒水与甜点",
     
     // Digital Category Tabs
     "tab-digital-all": "全部菜品",
@@ -111,11 +74,6 @@ const translations = {
     "tab-digital-drinks": "饮品酒单",
 
     // General Static Content
-    "story-subtitle": "匠心工艺",
-    "story-title": "自2012年起精雕细琢",
-    "story-p1": "在二番寿司，我们相信寿司不仅是食物，更是一种精雕细琢的艺术形式。我们的主厨带来了东京银座二十多年的传统烹饪经验，将其与本地采购的季节性食材相结合，创造出连接传统与现代的美味菜单。",
-    "story-p2": "每一粒米都调制到接近体温，每一片鱼肉都在黎明时分亲手挑选。我们为能提供尊崇日本美食简约与丰富性的正宗体验而感到自豪。",
-    "story-quote": "“制作寿司就是聆听海洋的声音，尊重米饭，满足灵魂。”",
     "info-subtitle": "寻找我们",
     "info-title": "营业时间与地址",
     "info-hours-title": "营业时间",
@@ -132,23 +90,12 @@ const translations = {
     "footer-quick-links": "快速链接",
     "footer-social-title": "关注我们",
     "footer-copyright-note": "© 2026 二番寿司。保留所有权利。",
-    "footer-legal": "激情设计。保证新鲜。",
-    
-    // Lightbox caption prefix
-    "lightbox-page": "菜单页",
-    "menu-title-1": "晚餐主菜单",
-    "menu-title-2": "握寿司与细卷",
-    "menu-title-3": "里卷与手卷",
-    "menu-title-4": "时令厨师发办",
-    "menu-title-5": "午市特惠",
-    "menu-title-6": "主厨品鉴大拼盘",
-    "menu-title-7": "特选饮品酒单"
+    "footer-legal": "激情设计。保证新鲜。"
   },
   fr: {
     "brand-sub": "SUSHI & BAR",
     "nav-home": "Accueil",
     "nav-menu": "Menu",
-    "nav-story": "Notre Histoire",
     "nav-info": "Horaires & Accès",
     "hero-badge": "Tradition Culinaire de Tokyo",
     "hero-title-1": "Sushi Artisanal",
@@ -160,18 +107,8 @@ const translations = {
     "menu-subtitle": "Explorez les Saveurs",
     "menu-title": "Notre Carte",
     
-    // Toggle Buttons & Search
-    "toggle-digital": "Menu Numérique",
-    "toggle-sheets": "Fiches Originales",
+    // Search Box Placeholder
     "search-placeholder": "Rechercher un plat (ex: Saumon, Udon, Sake)...",
-    "printed-menu-text": "Préférez-vous consulter les fiches imprimées originales ?",
-    "view-sheets-btn": "Voir les Fiches Originales",
-    
-    // Sheets Category Tabs
-    "tab-all": "Toutes",
-    "tab-main": "Plats Principaux",
-    "tab-specials": "Spécialités",
-    "tab-drinks": "Boissons & Desserts",
     
     // Digital Category Tabs
     "tab-digital-all": "Tous les Plats",
@@ -183,11 +120,6 @@ const translations = {
     "tab-digital-drinks": "Boissons",
 
     // General Static Content
-    "story-subtitle": "Le Savoir-Faire",
-    "story-title": "Façonner la Perfection depuis 2012",
-    "story-p1": "Chez Nichiban Sushi, nous pensons que le sushi is plus qu'un simple aliment : c'est un art méticuleux. Notre chef de cuisine apporte plus de deux décennies d'expérience culinaire traditionnelle de Ginza, à Tokyo, en l'associant à des ingrédients locaux et de saison pour créer une carte qui allie tradition et modernité.",
-    "story-p2": "Chaque grain de riz est assaisonné à la température du corps, et chaque tranche de poisson est sélectionnée à la main dès l'aube. Nous sommes fiers de vous offrir une expérience authentique qui honore la simplicité et la richesse de la gastronomie japonaise.",
-    "story-quote": '"Faire des sushis, c\'est écouter l\'océan, respecter le riz et satisfaire l\'âme."',
     "info-subtitle": "Nous Trouver",
     "info-title": "Horaires & Accès",
     "info-hours-title": "Horaires d'Ouverture",
@@ -204,30 +136,9 @@ const translations = {
     "footer-quick-links": "Liens Rapides",
     "footer-social-title": "Suivez-nous",
     "footer-copyright-note": "© 2026 Nichiban Sushi. Tous droits réservés.",
-    "footer-legal": "Conçu avec passion. Fraîcheur certifiée.",
-    
-    // Lightbox caption prefix
-    "lightbox-page": "Page de Menu",
-    "menu-title-1": "Menu Principal Dîner",
-    "menu-title-2": "Nigiri & Hosomaki",
-    "menu-title-3": "Uramaki & Temaki",
-    "menu-title-4": "Omakase de Saison",
-    "menu-title-5": "Formules Déjeuner",
-    "menu-title-6": "Plateaux de Dégustation",
-    "menu-title-7": "Carte des Boissons"
+    "footer-legal": "Conçu avec passion. Fraîcheur certifiée."
   }
 };
-
-// Original Menu Sheets Database
-const menuSheets = [
-  { id: 1, category: "main", image: "images/menu-1.png", titleKey: "menu-title-1" },
-  { id: 2, category: "main", image: "images/menu-2.png", titleKey: "menu-title-2" },
-  { id: 3, category: "main", image: "images/menu-3.png", titleKey: "menu-title-3" },
-  { id: 4, category: "specials", image: "images/menu-4.png", titleKey: "menu-title-4" },
-  { id: 5, category: "specials", image: "images/menu-5.png", titleKey: "menu-title-5" },
-  { id: 6, category: "specials", image: "images/menu-6.png", titleKey: "menu-title-6" },
-  { id: 7, category: "drinks", image: "images/drink-menu.png", titleKey: "menu-title-7" }
-];
 
 // Digitized Text Menu Database
 const digitalMenu = [
@@ -365,10 +276,8 @@ const digitalMenu = [
 
 // App State
 let currentLang = localStorage.getItem("nichiban_lang") || "en";
-let currentViewMode = "digital"; // "digital" or "sheets"
 let activeFilter = "all";
 let searchQuery = "";
-let lightboxIndex = 0;
 
 // Dynamic DOM Elements
 const header = document.getElementById("header");
@@ -378,112 +287,42 @@ const menuGrid = document.getElementById("menu-grid");
 const langButtons = document.querySelectorAll(".lang-btn");
 
 // Toggle Buttons
-const toggleDigitalBtn = document.getElementById("toggle-digital-btn");
-const toggleSheetsBtn = document.getElementById("toggle-sheets-btn");
 const searchContainer = document.getElementById("menu-search-container");
 const menuSearchInput = document.getElementById("menu-search");
 const tabsContainer = document.getElementById("menu-tabs-container");
-const printedMenuCta = document.getElementById("printed-menu-cta");
-const viewSheetsBtn = document.getElementById("view-sheets-btn");
-
-// Lightbox Elements
-const lightbox = document.getElementById("lightbox");
-const lightboxImg = document.getElementById("lightbox-img");
-const lightboxImgContainer = document.getElementById("lightbox-img-container");
-const lightboxClose = document.getElementById("lightbox-close");
-const lightboxPrev = document.getElementById("lightbox-prev");
-const lightboxNext = document.getElementById("lightbox-next");
-const lightboxCaption = document.getElementById("lightbox-caption");
-const zoomInBtn = document.getElementById("zoom-in");
-const zoomOutBtn = document.getElementById("zoom-out");
-const zoomResetBtn = document.getElementById("zoom-reset");
 
 // --- INITIALIZATION ---
 document.addEventListener("DOMContentLoaded", () => {
   setLanguage(currentLang);
-  setupToggleSelectors();
   renderTabs();
   renderMenu();
   setupEventListeners();
 });
 
-// --- TOGGLE CHANGER (DIGITAL VS SHEETS) ---
-function setupToggleSelectors() {
-  toggleDigitalBtn.addEventListener("click", () => {
-    setViewMode("digital");
-  });
-  toggleSheetsBtn.addEventListener("click", () => {
-    setViewMode("sheets");
-  });
-  
-  viewSheetsBtn.addEventListener("click", () => {
-    openLightbox(0); // Open the first sheet page directly
-  });
-}
-
-function setViewMode(mode) {
-  currentViewMode = mode;
-  
-  toggleDigitalBtn.classList.toggle("active", mode === "digital");
-  toggleSheetsBtn.classList.toggle("active", mode === "sheets");
-  
-  // Hide or show search and CTA based on mode
-  searchContainer.style.display = mode === "digital" ? "block" : "none";
-  printedMenuCta.style.display = mode === "digital" ? "block" : "none";
-  
-  // Reset active category filter to 'all' on toggle
-  activeFilter = "all";
-  menuSearchInput.value = "";
-  searchQuery = "";
-  
-  renderTabs();
-  renderMenu();
-}
-
 // --- RENDER DYNAMIC TABS ---
 function renderTabs() {
   tabsContainer.innerHTML = "";
   
-  if (currentViewMode === "sheets") {
-    // Original Paper sheets categories
-    const sheetsTabs = [
-      { filter: "all", key: "tab-all", text: "All Sheets" },
-      { filter: "main", key: "tab-main", text: "Main Course" },
-      { filter: "specials", key: "tab-specials", text: "Chef's Specials" },
-      { filter: "drinks", key: "tab-drinks", text: "Drinks & Desserts" }
-    ];
+  // Digital Text Menu categories
+  const digitalTabs = [
+    { filter: "all", key: "tab-digital-all", text: "All Dishes" },
+    { filter: "specials", key: "tab-digital-specials", text: "Specials" },
+    { filter: "sushi", key: "tab-digital-sushi", text: "Sushi & Rolls" },
+    { filter: "mains", key: "tab-digital-mains", text: "Mains & Udon" },
+    { filter: "lunch", key: "tab-digital-lunch", text: "Lunch" },
+    { filter: "appetizers", key: "tab-digital-appetizers", text: "Appetizers" },
+    { filter: "drinks", key: "tab-digital-drinks", text: "Drinks" }
+  ];
+  
+  digitalTabs.forEach(t => {
+    const btn = document.createElement("button");
+    btn.className = `tab-btn ${activeFilter === t.filter ? "active" : ""}`;
+    btn.setAttribute("data-filter", t.filter);
+    btn.textContent = translations[currentLang][t.key] || t.text;
     
-    sheetsTabs.forEach(t => {
-      const btn = document.createElement("button");
-      btn.className = `tab-btn ${activeFilter === t.filter ? "active" : ""}`;
-      btn.setAttribute("data-filter", t.filter);
-      btn.textContent = translations[currentLang][t.key] || t.text;
-      
-      btn.addEventListener("click", () => handleTabClick(btn, t.filter));
-      tabsContainer.appendChild(btn);
-    });
-  } else {
-    // Digital Text Menu categories
-    const digitalTabs = [
-      { filter: "all", key: "tab-digital-all", text: "All Dishes" },
-      { filter: "specials", key: "tab-digital-specials", text: "Specials" },
-      { filter: "sushi", key: "tab-digital-sushi", text: "Sushi & Rolls" },
-      { filter: "mains", key: "tab-digital-mains", text: "Mains & Udon" },
-      { filter: "lunch", key: "tab-digital-lunch", text: "Lunch" },
-      { filter: "appetizers", key: "tab-digital-appetizers", text: "Appetizers" },
-      { filter: "drinks", key: "tab-digital-drinks", text: "Drinks" }
-    ];
-    
-    digitalTabs.forEach(t => {
-      const btn = document.createElement("button");
-      btn.className = `tab-btn ${activeFilter === t.filter ? "active" : ""}`;
-      btn.setAttribute("data-filter", t.filter);
-      btn.textContent = translations[currentLang][t.key] || t.text;
-      
-      btn.addEventListener("click", () => handleTabClick(btn, t.filter));
-      tabsContainer.appendChild(btn);
-    });
-  }
+    btn.addEventListener("click", () => handleTabClick(btn, t.filter));
+    tabsContainer.appendChild(btn);
+  });
 }
 
 function handleTabClick(clickedBtn, filterValue) {
@@ -558,58 +397,6 @@ function setLanguage(lang) {
 function renderMenu() {
   menuGrid.innerHTML = "";
   
-  if (currentViewMode === "sheets") {
-    renderMenuSheets();
-  } else {
-    renderDigitalMenu();
-  }
-}
-
-// --- RENDER SHEETS VIEW ---
-function renderMenuSheets() {
-  // Reset grid columns to fit card style
-  menuGrid.className = "menu-grid";
-  
-  // Filter sheets
-  const filteredSheets = menuSheets.filter(sheet => {
-    return activeFilter === "all" || sheet.category === activeFilter;
-  });
-
-  filteredSheets.forEach((sheet, idx) => {
-    const card = document.createElement("div");
-    card.className = "menu-card";
-    
-    const title = translations[currentLang][sheet.titleKey] || "Menu Sheet";
-    const viewWord = currentLang === "zh" ? "放大查看" : (currentLang === "fr" ? "Agrandir" : "View Details");
-
-    card.innerHTML = `
-      <div class="menu-image-container">
-        <img src="${sheet.image}" alt="${title}" class="menu-img" loading="lazy">
-        <div class="menu-overlay">
-          <div class="zoom-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
-          </div>
-          <p style="font-weight: 600; font-size: 0.9rem; letter-spacing: 0.05em;">${viewWord}</p>
-        </div>
-      </div>
-      <div class="menu-meta">
-        <h3 class="menu-title">${title}</h3>
-      </div>
-    `;
-    
-    // Open sheet index in Lightbox on click
-    card.addEventListener("click", () => {
-      // Find index in main menuSheets array
-      const globalIdx = menuSheets.findIndex(item => item.id === sheet.id);
-      openLightbox(globalIdx);
-    });
-
-    menuGrid.appendChild(card);
-  });
-}
-
-// --- RENDER DIGITAL TEXT MENU ---
-function renderDigitalMenu() {
   // Update class to hold text sections
   menuGrid.className = "menu-digital-grid";
   
@@ -715,129 +502,6 @@ function renderDigitalMenu() {
   }
 }
 
-// --- LIGHTBOX CONTROLLER ---
-let zoomScale = 1;
-let isDragging = false;
-let startX = 0, startY = 0;
-let translateX = 0, translateY = 0;
-
-function openLightbox(index) {
-  lightboxIndex = index;
-  const item = menuSheets[lightboxIndex];
-  if (!item) return;
-
-  lightboxImg.src = item.image;
-  
-  const prefix = translations[currentLang]["lightbox-page"];
-  lightboxCaption.textContent = `${prefix} ${lightboxIndex + 1} - ${translations[currentLang][item.titleKey]}`;
-  
-  resetZoom();
-
-  lightbox.classList.add("active");
-  document.body.style.overflow = "hidden"; // Prevent page scroll
-
-  updateLightboxNav();
-}
-
-function updateLightboxNav() {
-  lightboxPrev.style.display = lightboxIndex > 0 ? "flex" : "none";
-  lightboxNext.style.display = lightboxIndex < menuSheets.length - 1 ? "flex" : "none";
-}
-
-function closeLightbox() {
-  lightbox.classList.remove("active");
-  document.body.style.overflow = ""; // Enable page scroll
-}
-
-function navigateLightbox(dir) {
-  const newIndex = lightboxIndex + dir;
-  if (newIndex >= 0 && newIndex < menuSheets.length) {
-    openLightbox(newIndex);
-  }
-}
-
-// Zoom / Panning
-function updateZoomStyles() {
-  lightboxImgContainer.style.transform = `translate(${translateX}px, ${translateY}px) scale(${zoomScale})`;
-}
-
-function resetZoom() {
-  zoomScale = 1;
-  translateX = 0;
-  translateY = 0;
-  lightboxImgContainer.style.transition = "transform 0.2s ease-out";
-  updateZoomStyles();
-  setTimeout(() => {
-    lightboxImgContainer.style.transition = "none";
-  }, 200);
-}
-
-function adjustZoom(amount) {
-  zoomScale = Math.min(Math.max(zoomScale + amount, 1), 4);
-  if (zoomScale === 1) {
-    translateX = 0;
-    translateY = 0;
-  }
-  lightboxImgContainer.style.transition = "transform 0.15s ease-out";
-  updateZoomStyles();
-  setTimeout(() => {
-    lightboxImgContainer.style.transition = "none";
-  }, 150);
-}
-
-// Drag & Pan listeners
-lightboxImgContainer.addEventListener("mousedown", (e) => {
-  if (zoomScale === 1) return;
-  isDragging = true;
-  lightboxImgContainer.classList.add("dragging");
-  startX = e.clientX - translateX;
-  startY = e.clientY - translateY;
-  e.preventDefault();
-});
-
-window.addEventListener("mousemove", (e) => {
-  if (!isDragging) return;
-  translateX = e.clientX - startX;
-  translateY = e.clientY - startY;
-  
-  const maxOffset = (zoomScale - 1) * 300;
-  translateX = Math.min(Math.max(translateX, -maxOffset), maxOffset);
-  translateY = Math.min(Math.max(translateY, -maxOffset), maxOffset);
-  
-  updateZoomStyles();
-});
-
-window.addEventListener("mouseup", () => {
-  isDragging = false;
-  lightboxImgContainer.classList.remove("dragging");
-});
-
-// Touch pan
-lightboxImgContainer.addEventListener("touchstart", (e) => {
-  if (zoomScale === 1) return;
-  isDragging = true;
-  const touch = e.touches[0];
-  startX = touch.clientX - translateX;
-  startY = touch.clientY - translateY;
-}, { passive: true });
-
-lightboxImgContainer.addEventListener("touchmove", (e) => {
-  if (!isDragging) return;
-  const touch = e.touches[0];
-  translateX = touch.clientX - startX;
-  translateY = touch.clientY - startY;
-  
-  const maxOffset = (zoomScale - 1) * 200;
-  translateX = Math.min(Math.max(translateX, -maxOffset), maxOffset);
-  translateY = Math.min(Math.max(translateY, -maxOffset), maxOffset);
-  
-  updateZoomStyles();
-}, { passive: true });
-
-lightboxImgContainer.addEventListener("touchend", () => {
-  isDragging = false;
-});
-
 // --- GENERAL EVENT LISTENERS ---
 function setupEventListeners() {
   // 1. Language buttons
@@ -874,37 +538,5 @@ function setupEventListeners() {
       menuToggle.classList.remove("active");
       navMenu.classList.remove("active");
     });
-  });
-
-  // 5. Lightbox Nav controls
-  lightboxClose.addEventListener("click", closeLightbox);
-  lightboxPrev.addEventListener("click", () => navigateLightbox(-1));
-  lightboxNext.addEventListener("click", () => navigateLightbox(1));
-  
-  lightbox.addEventListener("click", (e) => {
-    if (e.target === lightbox || e.target === lightbox.querySelector(".lightbox-wrapper")) {
-      closeLightbox();
-    }
-  });
-
-  zoomInBtn.addEventListener("click", () => adjustZoom(0.5));
-  zoomOutBtn.addEventListener("click", () => adjustZoom(-0.5));
-  zoomResetBtn.addEventListener("click", resetZoom);
-  
-  lightboxImgContainer.addEventListener("dblclick", () => {
-    if (zoomScale > 1) resetZoom();
-    else adjustZoom(1);
-  });
-
-  // 6. Keyboard accessibility
-  document.addEventListener("keydown", (e) => {
-    if (!lightbox.classList.contains("active")) return;
-    
-    if (e.key === "Escape") closeLightbox();
-    else if (e.key === "ArrowLeft") navigateLightbox(-1);
-    else if (e.key === "ArrowRight") navigateLightbox(1);
-    else if (e.key === "+" || e.key === "=") adjustZoom(0.5);
-    else if (e.key === "-") adjustZoom(-0.5);
-    else if (e.key === "0") resetZoom();
   });
 }
